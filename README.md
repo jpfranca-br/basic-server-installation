@@ -2,6 +2,18 @@
 
 This script automates the setup of a web server with Nginx and Let's Encrypt SSL certificates on a clean Ubuntu Linux server. It handles the configuration of multiple domains and sets up a secure reverse proxy environment.
 
+## TL;DR
+
+- **What it is:** one script that turns a clean Ubuntu server into an Nginx reverse proxy with Let's Encrypt HTTPS for one or more domains, plus a UFW firewall.
+- **Before you start:** point a DNS **A record** for each domain at the server's IP, and use a sudo user rather than root.
+- **Run:**
+  ```bash
+  sudo apt install git -y
+  git clone https://github.com/jpfranca-br/basic-server-installation.git
+  cd basic-server-installation && chmod +x server-setup.sh && ./server-setup.sh
+  ```
+- **Answer the prompts:** your email (for certificate notices), the domains, and the local port Nginx should forward to (default `8080`).
+
 ## Prerequisites
 
 Before running this script, ensure you have:
